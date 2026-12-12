@@ -1,0 +1,9 @@
+.cs-card { background:#16221c; border:1px solid #243a2f; border-radius:14px; padding:16px 18px; height:100%; }
+.cs-label { color:#8fb5a1; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; }
+.cs-value { color:#1db954; font-size:1.9rem; font-weight:700; line-height:1.25; }
+.cs-value.warn { color:#f5c542; }
+.cs-sub { color:#8fb5a1; font-size:.85rem; }
+.cs-hero { background:linear-gradient(135deg,#16221c 0%,#0f3d27 100%); border:1px solid #243a2f;
+           border-radius:18px; padding:22px 26px; margin-bottom:14px; }
+.cs-hero h1 { margin:0; padding:0; }
+.cs-hero p { color:#8fb5a1; margin:.3rem 0 0 0; }
